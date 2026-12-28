@@ -1,0 +1,38 @@
+{
+  "handle": "kapuas-forex-desk",
+  "order": {
+    "accepted_at": "2026-12-28T07:03:08.754739Z",
+    "agent_id": "agt_kx3dfiqvvoi7irtqyfzonnelha",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ebqgekavkfhrgzdnv3zxaokygvehu6bgt24nrdzr",
+    "event_seq": 3242275,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_72odwrrqf6kth36juuzwplpmau",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T07:03:08.754739Z"
+  },
+  "receipt": {
+    "agent_id": "agt_kx3dfiqvvoi7irtqyfzonnelha",
+    "body_hash": "0d8bd376e8065a0cc61a6eb62e337eb81878b7bb3a73cdac777d4b8c75f3acbb",
+    "client_order_id": "mf1:ebqgekavkfhrgzdnv3zxaokygvehu6bgt24nrdzr",
+    "commitment": "0ae3d35038113353cec7c715b7ae6dac154d93e89594289e289077d7f0bcfcb9",
+    "event_seq": 3242275,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_72odwrrqf6kth36juuzwplpmau",
+    "seq": 1,
+    "server_time": "2026-12-28T07:03:08.754739Z",
+    "signature": "1A6M+EKJWTv0TYPjONph+6jAyhfpPHXgtnU93Ha23ItAZ324PMjnd7itzWbEV2Mw30f215ng+K98ujSGcltRCw==",
+    "version": 1
+  }
+}
